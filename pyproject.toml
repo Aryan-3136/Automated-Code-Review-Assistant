@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "oose-code-review-assistant"
+version = "0.1.0"
+description = "Modular Python AST-based code smell review assistant for an OOSE research prototype"
+requires-python = ">=3.10"
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov>=4"]
+[project.scripts]
+oose-review = "code_review_assistant.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

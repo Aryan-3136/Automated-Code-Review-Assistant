@@ -1,0 +1,118 @@
+{
+  "description": "Hand-constructed rule-conformance checks; not independent real-world accuracy validation",
+  "python": "3.13.5",
+  "case_count": 12,
+  "exact_case_matches": 12,
+  "tp": 8,
+  "fp": 0,
+  "fn": 0,
+  "precision_on_constructed_cases": 1.0,
+  "recall_on_constructed_cases": 1.0,
+  "benchmark_repetitions": 1000,
+  "total_time_ms": 104.525,
+  "mean_time_ms_per_analysis": 0.10453,
+  "cases": [
+    {
+      "case": "clean",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "case": "params_over",
+      "expected": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "actual": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "match": true
+    },
+    {
+      "case": "params_boundary",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "case": "method_over",
+      "expected": [
+        "LONG_METHOD"
+      ],
+      "actual": [
+        "LONG_METHOD"
+      ],
+      "match": true
+    },
+    {
+      "case": "method_boundary",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "case": "class_over",
+      "expected": [
+        "LARGE_CLASS"
+      ],
+      "actual": [
+        "LARGE_CLASS"
+      ],
+      "match": true
+    },
+    {
+      "case": "class_boundary",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "case": "bound_method",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "case": "async_params",
+      "expected": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "actual": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "match": true
+    },
+    {
+      "case": "mixed",
+      "expected": [
+        "EXCESSIVE_PARAMETERS",
+        "LARGE_CLASS"
+      ],
+      "actual": [
+        "LARGE_CLASS",
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "match": true
+    },
+    {
+      "case": "nested",
+      "expected": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "actual": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "match": true
+    },
+    {
+      "case": "single_kw",
+      "expected": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "actual": [
+        "EXCESSIVE_PARAMETERS"
+      ],
+      "match": true
+    }
+  ]
+}
