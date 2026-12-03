@@ -37,3 +37,4 @@ class AnalysisResult:
             "metrics": self.metrics,
             "findings": [asdict(item) for item in self.findings],
         }
+ 
