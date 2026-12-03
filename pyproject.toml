@@ -8,6 +8,7 @@ description = "Modular Python AST-based code smell review assistant for an OOSE 
 requires-python = ">=3.10"
 [project.optional-dependencies]
 dev = ["pytest>=7", "pytest-cov>=4"]
+research = ["requests==2.32.5", "click==8.1.8", "jinja2==3.1.6", "pylint==4.1.5", "radon==6.0.1", "numpy", "scipy", "matplotlib"]
 [project.scripts]
 oose-review = "code_review_assistant.cli:main"
 [tool.setuptools.packages.find]
