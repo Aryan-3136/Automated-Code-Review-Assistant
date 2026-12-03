@@ -1,0 +1,25 @@
+digraph Activity {
+graph [rankdir=TB,bgcolor="white",pad=.10,ranksep=.23,dpi=300];
+node [shape=box,style="rounded,filled",fillcolor="#eef4f9",fontname="Liberation Sans",fontsize=14,color="#4a647d"];
+edge [fontname="Liberation Sans",fontsize=11,color="#4a647d"];
+Start [shape=point,fillcolor="#25465e",width=.14,label=""];
+Read [label="Validate thresholds and path\nRead UTF-8 source"];
+Ready [shape=diamond,label="Setup succeeded?"];
+Parse [label="Parse Python source"];
+Parsed [shape=diamond,label="Valid syntax?"];
+Analyze [label="Count units, run detectors, sort findings"];
+Report [label="Format text or JSON"];
+Output [shape=diamond,label="Output path?"];
+Print [label="Print report"];
+Save [label="Write report"];
+Error [label="Display error\nExit status 2",fillcolor="#fff2e7"];
+Done [shape=doublecircle,label="",width=.17,fillcolor="#25465e"];
+Start -> Read -> Ready;
+Ready -> Parse [label="yes"]; Ready -> Error [label="no"];
+Parse -> Parsed; Parsed -> Analyze [label="yes"]; Parsed -> Error [label="no"];
+Analyze -> Report -> Output;
+Output -> Print [label="no"]; Output -> Save [label="yes"];
+Save -> Error [label="write fails",style=dashed]; Save -> Done [label="success"];
+Print -> Done; Error -> Done;
+{rank=same; Print Save Error}
+}

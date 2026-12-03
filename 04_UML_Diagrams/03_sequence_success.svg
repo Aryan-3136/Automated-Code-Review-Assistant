@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="535" viewBox="0 0 950 535">
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#315369"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Liberation Sans, sans-serif" fill="#183248">
+<rect x="4" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="76" y="34" text-anchor="middle" font-size="15" font-weight="bold">Developer</text>
+<line x1="76" y1="47" x2="76" y2="509" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="163" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="235" y="34" text-anchor="middle" font-size="15" font-weight="bold">CLI</text>
+<line x1="235" y1="47" x2="235" y2="509" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="322" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="394" y="34" text-anchor="middle" font-size="15" font-weight="bold">CodeAnalyzer</text>
+<line x1="394" y1="47" x2="394" y2="509" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="481" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="553" y="34" text-anchor="middle" font-size="15" font-weight="bold">Python ast</text>
+<line x1="553" y1="47" x2="553" y2="509" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="640" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="712" y="34" text-anchor="middle" font-size="15" font-weight="bold">SmellDetector</text>
+<line x1="712" y1="47" x2="712" y2="509" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="799" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="871" y="34" text-anchor="middle" font-size="15" font-weight="bold">ReportGenerator</text>
+<line x1="871" y1="47" x2="871" y2="509" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<line x1="76" y1="83" x2="235" y2="83" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="91.0" y="61" width="128" height="19" fill="white"/>
+<text x="155" y="76" text-anchor="middle" font-size="15">path and options</text>
+<line x1="235" y1="126" x2="394" y2="126" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="242.0" y="104" width="144" height="19" fill="white"/>
+<text x="314" y="119" text-anchor="middle" font-size="15">analyze_file(path)</text>
+<line x1="394" y1="169" x2="553" y2="169" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="421.0" y="147" width="104" height="19" fill="white"/>
+<text x="473" y="162" text-anchor="middle" font-size="15">parse(source)</text>
+<line x1="553" y1="212" x2="394" y2="212" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="461.0" y="190" width="24" height="19" fill="white"/>
+<text x="473" y="205" text-anchor="middle" font-size="15">AST</text>
+<line x1="394" y1="255" x2="712" y2="255" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="401.0" y="233" width="304" height="19" fill="white"/>
+<text x="553" y="248" text-anchor="middle" font-size="15">detect(tree, config) for each detector</text>
+<line x1="712" y1="298" x2="394" y2="298" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="521.0" y="276" width="64" height="19" fill="white"/>
+<text x="553" y="291" text-anchor="middle" font-size="15">findings</text>
+<line x1="394" y1="341" x2="235" y2="341" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="230.0" y="319" width="168" height="19" fill="white"/>
+<text x="314" y="334" text-anchor="middle" font-size="15">sorted AnalysisResult</text>
+<line x1="235" y1="384" x2="871" y2="384" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="417.0" y="362" width="272" height="19" fill="white"/>
+<text x="553" y="377" text-anchor="middle" font-size="15">as_text(result) or as_json(result)</text>
+<line x1="871" y1="427" x2="235" y2="427" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="489.0" y="405" width="128" height="19" fill="white"/>
+<text x="553" y="420" text-anchor="middle" font-size="15">formatted report</text>
+<line x1="235" y1="470" x2="76" y2="470" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="103.0" y="448" width="104" height="19" fill="white"/>
+<text x="155" y="463" text-anchor="middle" font-size="15">print or save</text>
+</g></svg>

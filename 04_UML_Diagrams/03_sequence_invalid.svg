@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="363" viewBox="0 0 950 363">
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#315369"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Liberation Sans, sans-serif" fill="#183248">
+<rect x="4" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="76" y="34" text-anchor="middle" font-size="15" font-weight="bold">Developer</text>
+<line x1="76" y1="47" x2="76" y2="337" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="163" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="235" y="34" text-anchor="middle" font-size="15" font-weight="bold">CLI</text>
+<line x1="235" y1="47" x2="235" y2="337" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="322" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="394" y="34" text-anchor="middle" font-size="15" font-weight="bold">CodeAnalyzer</text>
+<line x1="394" y1="47" x2="394" y2="337" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="481" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="553" y="34" text-anchor="middle" font-size="15" font-weight="bold">Python ast</text>
+<line x1="553" y1="47" x2="553" y2="337" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="640" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="712" y="34" text-anchor="middle" font-size="15" font-weight="bold">SmellDetector</text>
+<line x1="712" y1="47" x2="712" y2="337" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<rect x="799" y="12" width="144" height="35" rx="4" fill="#eef4f9" stroke="#4a647d"/>
+<text x="871" y="34" text-anchor="middle" font-size="15" font-weight="bold">ReportGenerator</text>
+<line x1="871" y1="47" x2="871" y2="337" stroke="#8c9ba7" stroke-dasharray="5 4"/>
+<line x1="76" y1="83" x2="235" y2="83" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="67.0" y="61" width="176" height="19" fill="white"/>
+<text x="155" y="76" text-anchor="middle" font-size="15">path to invalid Python</text>
+<line x1="235" y1="126" x2="394" y2="126" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="242.0" y="104" width="144" height="19" fill="white"/>
+<text x="314" y="119" text-anchor="middle" font-size="15">analyze_file(path)</text>
+<line x1="394" y1="169" x2="553" y2="169" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="421.0" y="147" width="104" height="19" fill="white"/>
+<text x="473" y="162" text-anchor="middle" font-size="15">parse(source)</text>
+<line x1="553" y1="212" x2="394" y2="212" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="429.0" y="190" width="88" height="19" fill="white"/>
+<text x="473" y="205" text-anchor="middle" font-size="15">SyntaxError</text>
+<line x1="394" y1="255" x2="235" y2="255" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="274.0" y="233" width="80" height="19" fill="white"/>
+<text x="314" y="248" text-anchor="middle" font-size="15">ValueError</text>
+<line x1="235" y1="298" x2="76" y2="298" stroke="#315369" stroke-width="1.35" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+<rect x="91.0" y="276" width="128" height="19" fill="white"/>
+<text x="155" y="291" text-anchor="middle" font-size="15">error and exit 2</text>
+<text x="478" y="354" text-anchor="middle" font-size="13">This path assumes a readable .py file containing invalid Python syntax.</text>
+</g></svg>

@@ -1,0 +1,17 @@
+digraph UseCases {
+graph [rankdir=LR,bgcolor="white",pad=.12,nodesep=.33,dpi=280];
+node [fontname="Liberation Sans",fontsize=14,color="#4A647D"];
+edge [fontname="Liberation Sans",fontsize=11,color="#4A647D"];
+Developer [shape=plaintext,label="«actor»\nDeveloper"];
+subgraph cluster_assistant {
+label="Automated Code Review Assistant";
+fontname="Liberation Sans";fontsize=16;color="#8ca2b4";
+node [shape=ellipse,style=filled,fillcolor="#eef4f9"];
+Configure [label="Configure threshold values"];
+Analyze [label="Analyze a Python source file"];
+View [label="Read findings in the terminal"];
+Save [label="Save a text or JSON report"];
+{rank=same; Configure Analyze View Save}
+}
+Developer -> {Configure Analyze View Save} [dir=none];
+}

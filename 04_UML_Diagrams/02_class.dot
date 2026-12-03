@@ -1,0 +1,23 @@
+digraph ClassDiagram {
+  graph [bgcolor="white",rankdir=TB,dpi=260,nodesep=.23,ranksep=.38,pad=.1];
+  node [shape=plain, style=filled,fillcolor="#f4f7fb",color="#59728b",fontname="Liberation Sans",fontsize=12,margin=".11,.08"];
+  edge [color="#435a6e",fontcolor="#30495b",fontname="Liberation Sans",fontsize=10,arrowsize=.72];
+  L [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>LongMethodDetector</B></TD></TR><TR><TD ALIGN="LEFT">+ detect()</TD></TR></TABLE>>];
+  C [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>LargeClassDetector</B></TD></TR><TR><TD ALIGN="LEFT">+ detect()</TD></TR></TABLE>>];
+  P [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>ExcessiveParametersDetector</B></TD></TR><TR><TD ALIGN="LEFT">+ detect()</TD></TR></TABLE>>];
+  D [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>«abstract» SmellDetector</B></TD></TR><TR><TD ALIGN="LEFT">+ detect(tree, config): list[Finding]</TD></TR></TABLE>>];
+  A [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>CodeAnalyzer</B></TD></TR><TR><TD ALIGN="LEFT">− _detectors<BR ALIGN="LEFT"/>− _config</TD></TR><TR><TD ALIGN="LEFT">+ analyze(source)<BR ALIGN="LEFT"/>+ analyze_file(path)</TD></TR></TABLE>>];
+  R [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>ReviewConfig</B></TD></TR><TR><TD ALIGN="LEFT">max_function_lines<BR ALIGN="LEFT"/>max_class_methods<BR ALIGN="LEFT"/>max_parameters</TD></TR></TABLE>>];
+  G [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>ReportGenerator</B></TD></TR><TR><TD ALIGN="LEFT">+ as_text(result)<BR ALIGN="LEFT"/>+ as_json(result)</TD></TR></TABLE>>];
+  X [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>AnalysisResult</B></TD></TR><TR><TD ALIGN="LEFT">filename, metrics, findings</TD></TR><TR><TD ALIGN="LEFT">+ to_dict()</TD></TR></TABLE>>];
+  F [label=<<TABLE BORDER="1" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" COLOR="#59728b" BGCOLOR="#f4f7fb"><TR><TD ALIGN="CENTER"><B>Finding</B></TD></TR><TR><TD ALIGN="LEFT">rule_id, label, symbol, line<BR ALIGN="LEFT"/>observed, threshold, severity<BR ALIGN="LEFT"/>recommendation</TD></TR></TABLE>>];
+  {rank=same; L; C; P;}
+  {rank=same; D; A; R;}
+  {rank=same; G; X; F;}
+  L -> D [arrowhead=empty]; C -> D [arrowhead=empty]; P -> D [arrowhead=empty];
+  D -> A [dir=back,arrowtail=vee,label="uses  0..*"];
+  A -> R [arrowhead=vee,label="has   1"];
+  A -> X [style=dashed,arrowhead=vee,label="creates"];
+  G -> X [style=dashed,arrowhead=vee,label="formats"];
+  X -> F [arrowhead=vee,label="contains   0..*"];
+}

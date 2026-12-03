@@ -1,0 +1,15 @@
+digraph Components {
+graph [rankdir=TB,bgcolor="white",pad=.12,nodesep=.30,ranksep=.55,dpi=280];
+node [shape=component,style=filled,fillcolor="#eef4f9",fontname="Liberation Sans",fontsize=13,color="#4a647d"];
+edge [style=dashed,arrowhead=vee,color="#4a647d",fontsize=10,fontname="Liberation Sans"];
+CLI [label="«module»\ncli.py"]; Analyze [label="«module»\nanalyzer.py"];
+Detectors [label="«module»\ndetectors.py"]; Model [label="«module»\nmodels.py"];
+Report [label="«module»\nreporting.py"]; AST [label="«stdlib»\nast"];
+Json [label="«stdlib»\njson"];
+CLI -> Analyze; CLI -> Report; CLI -> Model;
+Analyze -> Detectors; Analyze -> Model; Analyze -> AST;
+Detectors -> Model; Detectors -> AST;
+Report -> Json;
+{rank=same; Analyze; Report}
+{rank=same; AST; Model; Json}
+}
