@@ -54,3 +54,30 @@ def test_non_utf8_input_returns_unicode_error(tmp_path):
     path.write_bytes(b'\xff\xfe')
     with pytest.raises(UnicodeError):
         CodeAnalyzer().analyze_file(str(path))
+
+
+@pytest.mark.parametrize(('source', 'status'), [('', 0), ('def broken(:', 2)])
+def test_cli_empty_and_invalid_source(tmp_path, capsys, source, status):
+    path = tmp_path / 'input.py'
+    path.write_text(source, encoding='utf-8')
+    if status == 0:
+        assert main([str(path), '--json']) == 0
+        assert json.loads(capsys.readouterr().out)['findings'] == []
+    else:
+        with pytest.raises(SystemExit) as exc:
+            main([str(path)])
+        assert exc.value.code == status
+        assert 'Invalid Python syntax' in capsys.readouterr().err
+
+
+def test_parameter_categories_and_named_method_receiver():
+    source = """class Demo:
+    @classmethod
+    def build(cls, a, /, b, *items, c, **options):
+        pass
+"""
+    result = CodeAnalyzer(config=ReviewConfig(max_parameters=4)).analyze(source)
+    assert [(f.symbol, f.observed, f.threshold) for f in result.findings] == [
+        ('build', 5, 4)
+    ]
+ 
