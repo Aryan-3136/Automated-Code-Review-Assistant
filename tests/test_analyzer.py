@@ -77,3 +77,4 @@ def test_async_function_and_keyword_parameters():
     result = CodeAnalyzer(config=ReviewConfig(max_parameters=2)).analyze(
         'async def fetch(a, *, b, c):\n    return a\n')
     assert result.findings[0].observed == 3
+ 
