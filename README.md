@@ -1,52 +1,41 @@
 # Automated Code Review Assistant
 
-This is a Python command-line tool that checks source files for a few common code smells. It reads the code with Python's AST parser and does not execute the file being checked.
+This Python command-line prototype reads a UTF-8 source file and reports structural review warnings. It parses the input with the standard AST module, without executing it.
 
-## Checks
+## Install and run
 
-- Long methods: functions exceeding the line limit
-- Large classes: classes exceeding the method limit
-- Excessive parameters: functions with too many arguments
+Use Python 3.10 or newer for the production tool. The complete study was verified on CPython 3.12.14.
 
-The limits are configurable. A warning is a suggestion to review the code, not proof that something is wrong.
-
-## Running the project
-
-Use Python 3.10 or newer. Open a terminal in this folder (the folder containing `pyproject.toml`).
-
-```powershell
-python -m pip install -e ".[dev]"
+```sh
+python -m venv .venv
+# Activate the virtual environment first.
+python -m pip install -e .
 oose-review samples/smelly_example.py --max-lines 4 --max-methods 3 --max-params 5
+oose-review samples/smelly_example.py --json --output report.json
 ```
 
-To save a JSON report:
+| Rule | Default | Observed value |
+| --- | ---: | --- |
+| Long Method | 30 | Inclusive physical lines from the definition to the AST end line. Counts blank lines, comments, docs, and continuations in that span. Decorators above the definition are outside it. |
+| Large Class | 10 | Synchronous and asynchronous function definitions immediately in the class body. Includes all names and excludes inherited and nested-class methods. |
+| Excessive Parameters | 5 | Positional-only, positional-or-keyword, keyword-only, and variadic parameters. The first positional parameter of a direct class-body method is subtracted when named self or cls. A bare star adds zero. |
 
-```powershell
-oose-review samples/smelly_example.py --json --output review.json
+A warning requires a count strictly above the threshold. Findings contain the rule, symbol, declaration line, observed count, limit, and a review suggestion. The CLI uses exit status 2 for invalid input.
+
+## Structure and tests
+
+The CLI calls CodeAnalyzer, which accepts detector instances implementing SmellDetector.detect. ReportGenerator formats AnalysisResult. ReviewConfig and Finding are frozen data objects. See docs/diagrams for the implemented class, use-case, sequence, activity, and component views.
+
+```sh
+python -m pip install -e ".[dev,research]" -c requirements-research-lock.txt
+python -m pytest -q -ra --cov=code_review_assistant --cov-report=term-missing
+python -m research.run_all
 ```
 
-## Tests
+The complete run passed 39 tests and covered 145/147 production statements. The research modules are collected with the research extras installed. Deep Nesting, Too Many Returns, and statement-based Long Method are isolated research tasks. The production command uses its original three rules.
 
-```powershell
-python -m pytest -q
-python -m pytest --cov=code_review_assistant --cov-report=term-missing
-```
+## Research
 
-## Files
+[Reproduction guide](research/README.md) describes the pinned input versions, corrected five-field comparison, scope policy, timing protocol, and annotation procedure. The replay uses 59 modules. It found no mismatches in 236 comparisons. Human review of the 130-warning worksheet is pending.
 
-- `analyzer.py`: reads the Python file and runs the checks
-- `detectors.py`: the three code-smell checks
-- `models.py`: settings and result data
-- `reporting.py`: text and JSON reports
-- `cli.py`: terminal commands
-- `tests/`: automated tests
-- `samples/`: example file to check
-- `docs/`: diagrams and assignment documentation
-
-## Project limits
-
-The tool only supports Python source files. It uses simple rules, so false positives are possible. It does not automatically refactor code. Results from the initial test suite should not be confused with accuracy on real-world projects.
-
-## Academic submission
-
-Review and understand the project before submitting it. Declare any AI assistance accurately as required by your faculty.
+Repository project URL: https://github.com/Aryan-3136/Automated-Code-Review-Assistant
