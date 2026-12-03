@@ -1,0 +1,515 @@
+{
+  "summary": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "files": 59,
+    "files_used_for_ratios": 55,
+    "reps": 15,
+    "warmup": 3,
+    "interleaved": true,
+    "function_registry_vs_monolith_ratio": {
+      "median": 1.479,
+      "min": 1.37,
+      "max": 1.599,
+      "wilcoxon_p": 1.1076151546135735e-10
+    },
+    "oo_modular_vs_monolith_ratio": {
+      "median": 2.032,
+      "min": 1.861,
+      "max": 2.272,
+      "wilcoxon_p": 1.1076151546135735e-10
+    },
+    "median_parse_share_of_monolith_time": 0.447,
+    "monolith_scaling": {
+      "ms_per_1000_nodes": 2.281,
+      "r_squared": 0.9909,
+      "loglog_slope": 1.025
+    },
+    "function_registry_scaling": {
+      "ms_per_1000_nodes": 3.259,
+      "r_squared": 0.9919,
+      "loglog_slope": 1.008
+    },
+    "oo_modular_scaling": {
+      "ms_per_1000_nodes": 4.32,
+      "r_squared": 0.9938,
+      "loglog_slope": 0.996
+    },
+    "total_nodes_largest_file": 12613
+  },
+  "files": [
+    {
+      "file": "requests/__init__.py",
+      "nodes": 489,
+      "parse_ms": 0.429275,
+      "monolith_ms": 0.946268,
+      "function_registry_ms": 1.411748,
+      "oo_modular_ms": 1.932603
+    },
+    {
+      "file": "requests/__version__.py",
+      "nodes": 41,
+      "parse_ms": 0.027025,
+      "monolith_ms": 0.075523,
+      "function_registry_ms": 0.113977,
+      "oo_modular_ms": 0.168685
+    },
+    {
+      "file": "requests/_internal_utils.py",
+      "nodes": 134,
+      "parse_ms": 0.099004,
+      "monolith_ms": 0.248231,
+      "function_registry_ms": 0.392474,
+      "oo_modular_ms": 0.530217
+    },
+    {
+      "file": "requests/adapters.py",
+      "nodes": 1972,
+      "parse_ms": 1.944302,
+      "monolith_ms": 4.120877,
+      "function_registry_ms": 5.919958,
+      "oo_modular_ms": 8.081478
+    },
+    {
+      "file": "requests/api.py",
+      "nodes": 181,
+      "parse_ms": 0.15688,
+      "monolith_ms": 0.366341,
+      "function_registry_ms": 0.542174,
+      "oo_modular_ms": 0.770806
+    },
+    {
+      "file": "requests/auth.py",
+      "nodes": 1496,
+      "parse_ms": 1.235194,
+      "monolith_ms": 2.793334,
+      "function_registry_ms": 4.116351,
+      "oo_modular_ms": 5.676796
+    },
+    {
+      "file": "requests/certs.py",
+      "nodes": 18,
+      "parse_ms": 0.015395,
+      "monolith_ms": 0.038834,
+      "function_registry_ms": 0.057694,
+      "oo_modular_ms": 0.086319
+    },
+    {
+      "file": "requests/compat.py",
+      "nodes": 205,
+      "parse_ms": 0.146777,
+      "monolith_ms": 0.384355,
+      "function_registry_ms": 0.578324,
+      "oo_modular_ms": 0.817633
+    },
+    {
+      "file": "requests/cookies.py",
+      "nodes": 1942,
+      "parse_ms": 1.947737,
+      "monolith_ms": 4.169665,
+      "function_registry_ms": 6.054063,
+      "oo_modular_ms": 8.195761
+    },
+    {
+      "file": "requests/exceptions.py",
+      "nodes": 280,
+      "parse_ms": 0.223852,
+      "monolith_ms": 0.567763,
+      "function_registry_ms": 0.84797,
+      "oo_modular_ms": 1.166051
+    },
+    {
+      "file": "requests/help.py",
+      "nodes": 422,
+      "parse_ms": 0.328334,
+      "monolith_ms": 0.797143,
+      "function_registry_ms": 1.181727,
+      "oo_modular_ms": 1.662977
+    },
+    {
+      "file": "requests/hooks.py",
+      "nodes": 95,
+      "parse_ms": 0.068181,
+      "monolith_ms": 0.179574,
+      "function_registry_ms": 0.2786,
+      "oo_modular_ms": 0.405894
+    },
+    {
+      "file": "requests/models.py",
+      "nodes": 3505,
+      "parse_ms": 3.692052,
+      "monolith_ms": 7.554139,
+      "function_registry_ms": 10.913397,
+      "oo_modular_ms": 14.79228
+    },
+    {
+      "file": "requests/packages.py",
+      "nodes": 166,
+      "parse_ms": 0.089302,
+      "monolith_ms": 0.261842,
+      "function_registry_ms": 0.405709,
+      "oo_modular_ms": 0.595001
+    },
+    {
+      "file": "requests/sessions.py",
+      "nodes": 2541,
+      "parse_ms": 2.502131,
+      "monolith_ms": 5.248766,
+      "function_registry_ms": 7.547146,
+      "oo_modular_ms": 10.305031
+    },
+    {
+      "file": "requests/status_codes.py",
+      "nodes": 477,
+      "parse_ms": 0.408184,
+      "monolith_ms": 0.94059,
+      "function_registry_ms": 1.392201,
+      "oo_modular_ms": 1.906154
+    },
+    {
+      "file": "requests/structures.py",
+      "nodes": 308,
+      "parse_ms": 0.236526,
+      "monolith_ms": 0.616501,
+      "function_registry_ms": 0.944262,
+      "oo_modular_ms": 1.319494
+    },
+    {
+      "file": "requests/utils.py",
+      "nodes": 3623,
+      "parse_ms": 3.931959,
+      "monolith_ms": 7.996232,
+      "function_registry_ms": 11.462834,
+      "oo_modular_ms": 15.647234
+    },
+    {
+      "file": "click/__init__.py",
+      "nodes": 139,
+      "parse_ms": 0.152009,
+      "monolith_ms": 0.327875,
+      "function_registry_ms": 0.49366,
+      "oo_modular_ms": 0.674869
+    },
+    {
+      "file": "click/_compat.py",
+      "nodes": 3038,
+      "parse_ms": 2.750036,
+      "monolith_ms": 6.054208,
+      "function_registry_ms": 8.973228,
+      "oo_modular_ms": 12.306199
+    },
+    {
+      "file": "click/_termui_impl.py",
+      "nodes": 3869,
+      "parse_ms": 3.749748,
+      "monolith_ms": 8.217065,
+      "function_registry_ms": 12.14546,
+      "oo_modular_ms": 16.262896
+    },
+    {
+      "file": "click/_textwrap.py",
+      "nodes": 252,
+      "parse_ms": 0.160973,
+      "monolith_ms": 0.441722,
+      "function_registry_ms": 0.679472,
+      "oo_modular_ms": 0.958468
+    },
+    {
+      "file": "click/_winconsole.py",
+      "nodes": 1209,
+      "parse_ms": 1.143003,
+      "monolith_ms": 2.458544,
+      "function_registry_ms": 3.669095,
+      "oo_modular_ms": 5.295735
+    },
+    {
+      "file": "click/core.py",
+      "nodes": 12613,
+      "parse_ms": 15.344931,
+      "monolith_ms": 30.374044,
+      "function_registry_ms": 43.182509,
+      "oo_modular_ms": 56.893197
+    },
+    {
+      "file": "click/decorators.py",
+      "nodes": 2142,
+      "parse_ms": 1.906626,
+      "monolith_ms": 4.196957,
+      "function_registry_ms": 6.137836,
+      "oo_modular_ms": 8.420134
+    },
+    {
+      "file": "click/exceptions.py",
+      "nodes": 1275,
+      "parse_ms": 1.095943,
+      "monolith_ms": 2.477929,
+      "function_registry_ms": 3.691172,
+      "oo_modular_ms": 5.041994
+    },
+    {
+      "file": "click/formatting.py",
+      "nodes": 1431,
+      "parse_ms": 1.219941,
+      "monolith_ms": 2.755607,
+      "function_registry_ms": 4.071256,
+      "oo_modular_ms": 5.541244
+    },
+    {
+      "file": "click/globals.py",
+      "nodes": 192,
+      "parse_ms": 0.149632,
+      "monolith_ms": 0.373752,
+      "function_registry_ms": 0.562301,
+      "oo_modular_ms": 0.801694
+    },
+    {
+      "file": "click/parser.py",
+      "nodes": 2489,
+      "parse_ms": 2.15581,
+      "monolith_ms": 4.779186,
+      "function_registry_ms": 7.014792,
+      "oo_modular_ms": 9.542513
+    },
+    {
+      "file": "click/shell_completion.py",
+      "nodes": 1918,
+      "parse_ms": 1.761468,
+      "monolith_ms": 3.788178,
+      "function_registry_ms": 5.52201,
+      "oo_modular_ms": 7.543659
+    },
+    {
+      "file": "click/termui.py",
+      "nodes": 2208,
+      "parse_ms": 2.104131,
+      "monolith_ms": 4.422644,
+      "function_registry_ms": 6.405463,
+      "oo_modular_ms": 8.691044
+    },
+    {
+      "file": "click/testing.py",
+      "nodes": 2184,
+      "parse_ms": 1.908429,
+      "monolith_ms": 4.207045,
+      "function_registry_ms": 6.160735,
+      "oo_modular_ms": 8.43017
+    },
+    {
+      "file": "click/types.py",
+      "nodes": 4217,
+      "parse_ms": 4.215709,
+      "monolith_ms": 8.715512,
+      "function_registry_ms": 12.747183,
+      "oo_modular_ms": 17.740601
+    },
+    {
+      "file": "click/utils.py",
+      "nodes": 2134,
+      "parse_ms": 2.05409,
+      "monolith_ms": 4.409841,
+      "function_registry_ms": 6.313695,
+      "oo_modular_ms": 8.613582
+    },
+    {
+      "file": "jinja2/__init__.py",
+      "nodes": 69,
+      "parse_ms": 0.071786,
+      "monolith_ms": 0.161118,
+      "function_registry_ms": 0.240134,
+      "oo_modular_ms": 0.351774
+    },
+    {
+      "file": "jinja2/_identifier.py",
+      "nodes": 12,
+      "parse_ms": 0.015837,
+      "monolith_ms": 0.032198,
+      "function_registry_ms": 0.045123,
+      "oo_modular_ms": 0.066664
+    },
+    {
+      "file": "jinja2/async_utils.py",
+      "nodes": 414,
+      "parse_ms": 0.313162,
+      "monolith_ms": 0.796274,
+      "function_registry_ms": 1.216129,
+      "oo_modular_ms": 1.69692
+    },
+    {
+      "file": "jinja2/bccache.py",
+      "nodes": 1314,
+      "parse_ms": 1.214268,
+      "monolith_ms": 2.690629,
+      "function_registry_ms": 4.002287,
+      "oo_modular_ms": 5.401753
+    },
+    {
+      "file": "jinja2/compiler.py",
+      "nodes": 11700,
+      "parse_ms": 14.200567,
+      "monolith_ms": 27.06603,
+      "function_registry_ms": 38.663279,
+      "oo_modular_ms": 50.517135
+    },
+    {
+      "file": "jinja2/constants.py",
+      "nodes": 5,
+      "parse_ms": 0.010787,
+      "monolith_ms": 0.018927,
+      "function_registry_ms": 0.025949,
+      "oo_modular_ms": 0.039464
+    },
+    {
+      "file": "jinja2/debug.py",
+      "nodes": 775,
+      "parse_ms": 0.581163,
+      "monolith_ms": 1.273281,
+      "function_registry_ms": 1.916285,
+      "oo_modular_ms": 2.749525
+    },
+    {
+      "file": "jinja2/defaults.py",
+      "nodes": 145,
+      "parse_ms": 0.121176,
+      "monolith_ms": 0.29091,
+      "function_registry_ms": 0.448062,
+      "oo_modular_ms": 0.634293
+    },
+    {
+      "file": "jinja2/environment.py",
+      "nodes": 6596,
+      "parse_ms": 7.289356,
+      "monolith_ms": 14.570551,
+      "function_registry_ms": 21.963629,
+      "oo_modular_ms": 29.106609
+    },
+    {
+      "file": "jinja2/exceptions.py",
+      "nodes": 598,
+      "parse_ms": 0.492732,
+      "monolith_ms": 1.12812,
+      "function_registry_ms": 1.668997,
+      "oo_modular_ms": 2.294141
+    },
+    {
+      "file": "jinja2/ext.py",
+      "nodes": 4281,
+      "parse_ms": 3.913913,
+      "monolith_ms": 8.46349,
+      "function_registry_ms": 12.035372,
+      "oo_modular_ms": 16.963076
+    },
+    {
+      "file": "jinja2/filters.py",
+      "nodes": 6002,
+      "parse_ms": 5.218949,
+      "monolith_ms": 10.792835,
+      "function_registry_ms": 15.773451,
+      "oo_modular_ms": 21.125282
+    },
+    {
+      "file": "jinja2/idtracking.py",
+      "nodes": 2061,
+      "parse_ms": 1.819075,
+      "monolith_ms": 4.087345,
+      "function_registry_ms": 5.91526,
+      "oo_modular_ms": 8.176364
+    },
+    {
+      "file": "jinja2/lexer.py",
+      "nodes": 3707,
+      "parse_ms": 3.204103,
+      "monolith_ms": 6.993237,
+      "function_registry_ms": 9.896164,
+      "oo_modular_ms": 13.213476
+    },
+    {
+      "file": "jinja2/loaders.py",
+      "nodes": 2865,
+      "parse_ms": 2.471089,
+      "monolith_ms": 5.452756,
+      "function_registry_ms": 7.987876,
+      "oo_modular_ms": 11.13227
+    },
+    {
+      "file": "jinja2/meta.py",
+      "nodes": 401,
+      "parse_ms": 0.288942,
+      "monolith_ms": 0.720336,
+      "function_registry_ms": 1.097417,
+      "oo_modular_ms": 1.506307
+    },
+    {
+      "file": "jinja2/nativetypes.py",
+      "nodes": 528,
+      "parse_ms": 0.457514,
+      "monolith_ms": 1.059521,
+      "function_registry_ms": 1.595126,
+      "oo_modular_ms": 2.180352
+    },
+    {
+      "file": "jinja2/nodes.py",
+      "nodes": 4932,
+      "parse_ms": 4.391202,
+      "monolith_ms": 9.850292,
+      "function_registry_ms": 14.205086,
+      "oo_modular_ms": 19.660954
+    },
+    {
+      "file": "jinja2/optimizer.py",
+      "nodes": 164,
+      "parse_ms": 0.100066,
+      "monolith_ms": 0.279298,
+      "function_registry_ms": 0.446637,
+      "oo_modular_ms": 0.627017
+    },
+    {
+      "file": "jinja2/parser.py",
+      "nodes": 6956,
+      "parse_ms": 7.141468,
+      "monolith_ms": 15.985504,
+      "function_registry_ms": 21.898384,
+      "oo_modular_ms": 29.746058
+    },
+    {
+      "file": "jinja2/runtime.py",
+      "nodes": 4408,
+      "parse_ms": 4.393137,
+      "monolith_ms": 9.523224,
+      "function_registry_ms": 13.993252,
+      "oo_modular_ms": 19.542571
+    },
+    {
+      "file": "jinja2/sandbox.py",
+      "nodes": 1648,
+      "parse_ms": 1.446474,
+      "monolith_ms": 3.24355,
+      "function_registry_ms": 4.833648,
+      "oo_modular_ms": 6.481688
+    },
+    {
+      "file": "jinja2/tests.py",
+      "nodes": 660,
+      "parse_ms": 0.525581,
+      "monolith_ms": 1.272057,
+      "function_registry_ms": 1.860519,
+      "oo_modular_ms": 2.580712
+    },
+    {
+      "file": "jinja2/utils.py",
+      "nodes": 2865,
+      "parse_ms": 2.679004,
+      "monolith_ms": 6.011597,
+      "function_registry_ms": 8.611161,
+      "oo_modular_ms": 11.73496
+    },
+    {
+      "file": "jinja2/visitor.py",
+      "nodes": 414,
+      "parse_ms": 0.28651,
+      "monolith_ms": 0.729752,
+      "function_registry_ms": 1.108242,
+      "oo_modular_ms": 1.569875
+    }
+  ]
+}

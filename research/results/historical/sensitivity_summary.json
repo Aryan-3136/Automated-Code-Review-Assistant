@@ -1,0 +1,105 @@
+{
+  "corpus_a": {
+    "long_method": 92,
+    "large_class": 14,
+    "excessive_parameters": 24,
+    "long_method_with_radon_sloc_le30": 47,
+    "long_method_with_statements_le30": 66,
+    "long_method_statements_gt30": 26,
+    "deep_nesting": 10,
+    "too_many_returns": 0,
+    "deep_nesting_first_draft_definition": 22,
+    "total_original_three_rules": 130
+  },
+  "corpus_b": {
+    "functions": 1527,
+    "classes": 271,
+    "long_method": 198,
+    "long_method_statements_gt30": 43,
+    "large_class": 26,
+    "excessive_parameters": 48,
+    "deep_nesting": 30,
+    "too_many_returns": 5,
+    "deep_nesting_first_draft_definition": 53
+  },
+  "sweeps": {
+    "long_method_physical_span": {
+      "10": 654,
+      "20": 327,
+      "30": 198,
+      "40": 125,
+      "50": 78,
+      "60": 50,
+      "70": 40,
+      "80": 25,
+      "90": 21,
+      "100": 19
+    },
+    "long_method_statements": {
+      "10": 256,
+      "20": 86,
+      "30": 43,
+      "40": 15,
+      "50": 10,
+      "60": 8,
+      "70": 6,
+      "80": 3,
+      "90": 1,
+      "100": 0
+    },
+    "long_method_radon_sloc": {
+      "10": 443,
+      "20": 178,
+      "30": 83,
+      "40": 55,
+      "50": 28,
+      "60": 18,
+      "70": 13,
+      "80": 9,
+      "90": 6,
+      "100": 3
+    },
+    "large_class_all_methods": {
+      "5": 53,
+      "10": 26,
+      "15": 14,
+      "20": 7,
+      "25": 4
+    },
+    "large_class_public_methods": {
+      "5": 33,
+      "10": 18,
+      "15": 7,
+      "20": 4,
+      "25": 2
+    },
+    "excessive_parameters": {
+      "3": 155,
+      "4": 79,
+      "5": 48,
+      "6": 26,
+      "7": 17,
+      "8": 16,
+      "9": 14
+    },
+    "deep_nesting": {
+      "1": 338,
+      "2": 117,
+      "3": 30,
+      "4": 8,
+      "5": 2,
+      "6": 1
+    },
+    "too_many_returns": {
+      "2": 90,
+      "3": 34,
+      "4": 13,
+      "5": 8,
+      "6": 5,
+      "7": 5,
+      "8": 2,
+      "9": 0,
+      "10": 0
+    }
+  }
+}

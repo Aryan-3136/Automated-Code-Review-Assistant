@@ -1,0 +1,172 @@
+{
+  "summary": {
+    "files": 59,
+    "all_equal": true,
+    "per_task_total_warnings": {
+      "V0": 272,
+      "T1_deep_nesting": 302,
+      "T2_too_many_returns": 277,
+      "T3_statement_count": 117
+    },
+    "mismatches": []
+  },
+  "measurements": [
+    {
+      "design": "monolith",
+      "task": "T1_deep_nesting",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 26,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:analyze"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:analyze": [
+          15,
+          18
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 342
+    },
+    {
+      "design": "function_registry",
+      "task": "T1_deep_nesting",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 30,
+      "lines_removed": 1,
+      "existing_units_modified": [],
+      "module_statements_modified": 1,
+      "cc_before_after_of_modified_units": {},
+      "ast_nodes_in_modified_units_before": 0
+    },
+    {
+      "design": "oo_modular",
+      "task": "T1_deep_nesting",
+      "existing_files_changed": 1,
+      "new_files": 1,
+      "lines_added": 39,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:CodeAnalyzer.__init__"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:CodeAnalyzer.__init__": [
+          5,
+          5
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 79
+    },
+    {
+      "design": "monolith",
+      "task": "T2_too_many_returns",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 15,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:analyze"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:analyze": [
+          15,
+          18
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 342
+    },
+    {
+      "design": "function_registry",
+      "task": "T2_too_many_returns",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 19,
+      "lines_removed": 1,
+      "existing_units_modified": [],
+      "module_statements_modified": 1,
+      "cc_before_after_of_modified_units": {},
+      "ast_nodes_in_modified_units_before": 0
+    },
+    {
+      "design": "oo_modular",
+      "task": "T2_too_many_returns",
+      "existing_files_changed": 1,
+      "new_files": 1,
+      "lines_added": 28,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:CodeAnalyzer.__init__"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:CodeAnalyzer.__init__": [
+          5,
+          5
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 79
+    },
+    {
+      "design": "monolith",
+      "task": "T3_statement_count",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 9,
+      "lines_removed": 1,
+      "existing_units_modified": [
+        "analyzer.py:analyze"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:analyze": [
+          15,
+          15
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 342
+    },
+    {
+      "design": "function_registry",
+      "task": "T3_statement_count",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 9,
+      "lines_removed": 1,
+      "existing_units_modified": [
+        "rules.py:long_method"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "rules.py:long_method": [
+          4,
+          4
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 61
+    },
+    {
+      "design": "oo_modular",
+      "task": "T3_statement_count",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 9,
+      "lines_removed": 1,
+      "existing_units_modified": [
+        "detectors.py:LongMethodDetector.detect"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "detectors.py:LongMethodDetector.detect": [
+          4,
+          4
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 85
+    }
+  ]
+}

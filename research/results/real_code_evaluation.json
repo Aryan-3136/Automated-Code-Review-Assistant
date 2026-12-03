@@ -1,0 +1,1073 @@
+{
+  "description": "Corpus A (nine files). Generated warnings, not verified smells. No accuracy claim.",
+  "python": "3.12.14",
+  "packages": {
+    "requests": "2.32.5",
+    "click": "8.1.8",
+    "jinja2": "3.1.6"
+  },
+  "files": 9,
+  "total_warnings": 130,
+  "designs_compared": [
+    "monolith",
+    "function_registry",
+    "oo_modular"
+  ],
+  "all_designs_equal": true,
+  "results": [
+    {
+      "package": "requests",
+      "file": "sessions.py",
+      "sha256": "0a5d5da449ce7f0af3ccf6e4bbe7a67a935e37846dff4ff9f08cb6c7e2464e6f",
+      "source_lines": 831,
+      "ast_nodes": 2541,
+      "warnings": 9,
+      "counts": {
+        "LONG_METHOD": 6,
+        "LARGE_CLASS": 1,
+        "EXCESSIVE_PARAMETERS": 2
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "should_strip_auth",
+          "line": 127,
+          "observed": 31,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "resolve_redirects",
+          "line": 159,
+          "observed": 9,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "resolve_redirects",
+          "line": 159,
+          "observed": 122,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Session",
+          "line": 356,
+          "observed": 19,
+          "threshold": 10
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 390,
+          "observed": 60,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "prepare_request",
+          "line": 457,
+          "observed": 42,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "request",
+          "line": 500,
+          "observed": 16,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "request",
+          "line": 500,
+          "observed": 92,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "send",
+          "line": 673,
+          "observed": 76,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "requests",
+      "file": "models.py",
+      "sha256": "32365d67893bb67c3ed67cf93ca4a18e63e6ab29342fa0dc8b09c59e06ff564e",
+      "source_lines": 1039,
+      "ast_nodes": 3505,
+      "warnings": 13,
+      "counts": {
+        "LONG_METHOD": 9,
+        "LARGE_CLASS": 2,
+        "EXCESSIVE_PARAMETERS": 2
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_encode_files",
+          "line": 137,
+          "observed": 67,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 258,
+          "observed": 10,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 258,
+          "observed": 33,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "PreparedRequest",
+          "line": 313,
+          "observed": 13,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "prepare",
+          "line": 351,
+          "observed": 10,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "prepare_url",
+          "line": 409,
+          "observed": 73,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "prepare_body",
+          "line": 494,
+          "observed": 77,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Response",
+          "line": 640,
+          "observed": 22,
+          "threshold": 10
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 658,
+          "observed": 46,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "iter_content",
+          "line": 799,
+          "observed": 57,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "iter_lines",
+          "line": 857,
+          "observed": 32,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "text",
+          "line": 910,
+          "observed": 36,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "json",
+          "line": 947,
+          "observed": 34,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "requests",
+      "file": "adapters.py",
+      "sha256": "f275f5d7781b6f5db7694b71d844e400dffa22c617f8cd9f4682c696e4c47119",
+      "source_lines": 696,
+      "ast_nodes": 1972,
+      "warnings": 12,
+      "counts": {
+        "LONG_METHOD": 9,
+        "LARGE_CLASS": 1,
+        "EXCESSIVE_PARAMETERS": 2
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_urllib3_request_context",
+          "line": 76,
+          "observed": 35,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "send",
+          "line": 119,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "HTTPAdapter",
+          "line": 143,
+          "observed": 15,
+          "threshold": 10
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "proxy_manager_for",
+          "line": 242,
+          "observed": 37,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "cert_verify",
+          "line": 280,
+          "observed": 55,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "build_response",
+          "line": 336,
+          "observed": 36,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "build_connection_pool_key_attributes",
+          "line": 373,
+          "observed": 49,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "get_connection_with_tls_context",
+          "line": 423,
+          "observed": 48,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "get_connection",
+          "line": 472,
+          "observed": 40,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "request_url",
+          "line": 523,
+          "observed": 31,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "send",
+          "line": 590,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "send",
+          "line": 590,
+          "observed": 107,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "click",
+      "file": "core.py",
+      "sha256": "4359c455d72d670bc83ce96de2f7c7928d136271c2784e3450412e97c5a9cafb",
+      "source_lines": 3047,
+      "ast_nodes": 12613,
+      "warnings": 33,
+      "counts": {
+        "LONG_METHOD": 21,
+        "LARGE_CLASS": 6,
+        "EXCESSIVE_PARAMETERS": 6
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Context",
+          "line": 169,
+          "observed": 29,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 269,
+          "observed": 16,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 269,
+          "observed": 171,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "scope",
+          "line": 479,
+          "observed": 36,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "invoke",
+          "line": 737,
+          "observed": 52,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "BaseCommand",
+          "line": 837,
+          "observed": 14,
+          "threshold": 10
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "make_context",
+          "line": 910,
+          "observed": 41,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "main",
+          "line": 1014,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "main",
+          "line": 1014,
+          "observed": 112,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_main_shell_completion",
+          "line": 1127,
+          "observed": 31,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Command",
+          "line": 1164,
+          "observed": 18,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 1206,
+          "observed": 12,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 1206,
+          "observed": 32,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "shell_complete",
+          "line": 1445,
+          "observed": 34,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "MultiCommand",
+          "line": 1481,
+          "observed": 12,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 1510,
+          "observed": 7,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 1510,
+          "observed": 37,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "result_callback",
+          "line": 1575,
+          "observed": 44,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "invoke",
+          "line": 1663,
+          "observed": 67,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "command",
+          "line": 1862,
+          "observed": 40,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "group",
+          "line": 1911,
+          "observed": 43,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Parameter",
+          "line": 2017,
+          "observed": 21,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 2093,
+          "observed": 12,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 2093,
+          "observed": 87,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "get_default",
+          "line": 2242,
+          "observed": 32,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "type_cast_value",
+          "line": 2298,
+          "observed": 50,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Option",
+          "line": 2452,
+          "observed": 12,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 2515,
+          "observed": 17,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 2515,
+          "observed": 117,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_parse_decls",
+          "line": 2645,
+          "observed": 54,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "add_to_parser",
+          "line": 2700,
+          "observed": 38,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "get_help_record",
+          "line": 2739,
+          "observed": 109,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "consume_value",
+          "line": 2936,
+          "observed": 36,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "click",
+      "file": "parser.py",
+      "sha256": "878b2775ca45e4e1eb65037cbc3f0859be4e072bd6ec005b8514e8c68beba92f",
+      "source_lines": 531,
+      "ast_nodes": 2489,
+      "warnings": 8,
+      "counts": {
+        "LONG_METHOD": 6,
+        "LARGE_CLASS": 0,
+        "EXCESSIVE_PARAMETERS": 2
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_unpack_args",
+          "line": 51,
+          "observed": 58,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "split_arg_string",
+          "line": 127,
+          "observed": 32,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 162,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 162,
+          "observed": 32,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "add_option",
+          "line": 293,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_match_short_opt",
+          "line": 423,
+          "observed": 39,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_get_value_from_state",
+          "line": 463,
+          "observed": 37,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_process_opts",
+          "line": 501,
+          "observed": 31,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "click",
+      "file": "decorators.py",
+      "sha256": "eede85f905a8c2d2e1e85ffa97ee18578638c8d4dca85404bbd8b7ef3233ebcb",
+      "source_lines": 562,
+      "ast_nodes": 2142,
+      "warnings": 6,
+      "counts": {
+        "LONG_METHOD": 5,
+        "LARGE_CLASS": 0,
+        "EXCESSIVE_PARAMETERS": 1
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "make_pass_decorator",
+          "line": 50,
+          "observed": 47,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "pass_meta_key",
+          "line": 99,
+          "observed": 31,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "command",
+          "line": 167,
+          "observed": 80,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "version_option",
+          "line": 412,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "version_option",
+          "line": 412,
+          "observed": 111,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "callback",
+          "line": 476,
+          "observed": 37,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "jinja2",
+      "file": "environment.py",
+      "sha256": "f6786b3fb0a1f8d6c65f4d30bf2af8cb2fae84d1ead8e09ceb48201ab9e2fdf9",
+      "source_lines": 1672,
+      "ast_nodes": 6596,
+      "warnings": 20,
+      "counts": {
+        "LONG_METHOD": 11,
+        "LARGE_CLASS": 2,
+        "EXCESSIVE_PARAMETERS": 7
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Environment",
+          "line": 144,
+          "observed": 32,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 294,
+          "observed": 22,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 294,
+          "observed": 75,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "overlay",
+          "line": 386,
+          "observed": 22,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "overlay",
+          "line": 386,
+          "observed": 70,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "_filter_test_common",
+          "line": 498,
+          "observed": 7,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_filter_test_common",
+          "line": 498,
+          "observed": 53,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "call_filter",
+          "line": 552,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "call_test",
+          "line": 573,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "compile",
+          "line": 732,
+          "observed": 40,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "compile_expression",
+          "line": 773,
+          "observed": 44,
+          "threshold": 30
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "compile_templates",
+          "line": 818,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "compile_templates",
+          "line": 818,
+          "observed": 80,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "list_templates",
+          "line": 899,
+          "observed": 36,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "get_template",
+          "line": 982,
+          "observed": 35,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "select_template",
+          "line": 1019,
+          "observed": 52,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Template",
+          "line": 1136,
+          "observed": 19,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__new__",
+          "line": 1167,
+          "observed": 19,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__new__",
+          "line": 1167,
+          "observed": 48,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "dump",
+          "line": 1591,
+          "observed": 39,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "jinja2",
+      "file": "parser.py",
+      "sha256": "94b385cb7b0498773921a1074621f5b1056721dda6a14433872789653b5d637d",
+      "source_lines": 1049,
+      "ast_nodes": 6956,
+      "warnings": 11,
+      "counts": {
+        "LONG_METHOD": 10,
+        "LARGE_CLASS": 1,
+        "EXCESSIVE_PARAMETERS": 0
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "Parser",
+          "line": 48,
+          "observed": 53,
+          "threshold": 10
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_fail_ut_eof",
+          "line": 90,
+          "observed": 39,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_block",
+          "line": 296,
+          "observed": 31,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_from",
+          "line": 364,
+          "observed": 41,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_assign_target",
+          "line": 473,
+          "observed": 38,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_primary",
+          "line": 643,
+          "observed": 41,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_tuple",
+          "line": 685,
+          "observed": 68,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_subscribed",
+          "line": 840,
+          "observed": 31,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_call_args",
+          "line": 872,
+          "observed": 55,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "parse_test",
+          "line": 958,
+          "observed": 37,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "subparse",
+          "line": 996,
+          "observed": 48,
+          "threshold": 30
+        }
+      ]
+    },
+    {
+      "package": "jinja2",
+      "file": "compiler.py",
+      "sha256": "f51a42425e57f3c0479652623ec1cf876f791e1d2e029bf0149350baeb542de3",
+      "source_lines": 1998,
+      "ast_nodes": 11700,
+      "warnings": 18,
+      "counts": {
+        "LONG_METHOD": 15,
+        "LARGE_CLASS": 1,
+        "EXCESSIVE_PARAMETERS": 2
+      },
+      "designs_equal": true,
+      "warnings_list": [
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "generate",
+          "line": 101,
+          "observed": 7,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 168,
+          "observed": 50,
+          "threshold": 30
+        },
+        {
+          "rule": "LARGE_CLASS",
+          "symbol": "CodeGenerator",
+          "line": 300,
+          "observed": 93,
+          "threshold": 10
+        },
+        {
+          "rule": "EXCESSIVE_PARAMETERS",
+          "symbol": "__init__",
+          "line": 301,
+          "observed": 6,
+          "threshold": 5
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "__init__",
+          "line": 301,
+          "observed": 72,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "signature",
+          "line": 481,
+          "observed": 56,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "pull_dependencies",
+          "line": 538,
+          "observed": 45,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "macro_body",
+          "line": 614,
+          "observed": 82,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "pop_assign_tracking",
+          "line": 784,
+          "observed": 42,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_Template",
+          "line": 829,
+          "observed": 121,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_Block",
+          "line": 951,
+          "observed": 48,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_Extends",
+          "line": 1000,
+          "observed": 41,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_Include",
+          "line": 1042,
+          "observed": 57,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_FromImport",
+          "line": 1126,
+          "observed": 54,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_For",
+          "line": 1181,
+          "observed": 138,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_make_finalize",
+          "line": 1400,
+          "observed": 47,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "visit_Output",
+          "line": 1503,
+          "observed": 78,
+          "threshold": 30
+        },
+        {
+          "rule": "LONG_METHOD",
+          "symbol": "_filter_test_common",
+          "line": 1795,
+          "observed": 40,
+          "threshold": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1643 @@
+{
+  "summary": {
+    "files": 59,
+    "module_by_state_comparisons": 236,
+    "compared_fields": [
+      "rule_id",
+      "symbol",
+      "line",
+      "observed",
+      "threshold"
+    ],
+    "all_equal": true,
+    "per_task_total_warnings": {
+      "V0": 272,
+      "T1_deep_nesting": 301,
+      "T2_too_many_returns": 277,
+      "T3_statement_count": 117
+    },
+    "mismatches": []
+  },
+  "measurements": [
+    {
+      "design": "monolith",
+      "task": "T1_deep_nesting",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 28,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:analyze_detailed"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:analyze_detailed": [
+          15,
+          18
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 354,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "function_registry",
+      "task": "T1_deep_nesting",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 32,
+      "lines_removed": 1,
+      "existing_units_modified": [],
+      "module_statements_modified": 1,
+      "cc_before_after_of_modified_units": {},
+      "ast_nodes_in_modified_units_before": 0,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "oo_modular",
+      "task": "T1_deep_nesting",
+      "existing_files_changed": 1,
+      "new_files": 1,
+      "lines_added": 39,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:CodeAnalyzer.__init__"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:CodeAnalyzer.__init__": [
+          5,
+          5
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 79,
+      "imports_added_by_file": {
+        "analyzer.py": [
+          "from .nesting import NestingDetector"
+        ],
+        "nesting.py": [
+          "from .detectors import SmellDetector, FUNCTIONS",
+          "from .models import Finding",
+          "import ast"
+        ]
+      },
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "monolith",
+      "task": "T2_too_many_returns",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 17,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:analyze_detailed"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:analyze_detailed": [
+          15,
+          18
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 354,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "function_registry",
+      "task": "T2_too_many_returns",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 21,
+      "lines_removed": 1,
+      "existing_units_modified": [],
+      "module_statements_modified": 1,
+      "cc_before_after_of_modified_units": {},
+      "ast_nodes_in_modified_units_before": 0,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "oo_modular",
+      "task": "T2_too_many_returns",
+      "existing_files_changed": 1,
+      "new_files": 1,
+      "lines_added": 28,
+      "lines_removed": 0,
+      "existing_units_modified": [
+        "analyzer.py:CodeAnalyzer.__init__"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:CodeAnalyzer.__init__": [
+          5,
+          5
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 79,
+      "imports_added_by_file": {
+        "analyzer.py": [
+          "from .returns import ReturnCountDetector"
+        ],
+        "returns.py": [
+          "from .detectors import SmellDetector, FUNCTIONS",
+          "from .models import Finding",
+          "import ast"
+        ]
+      },
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "monolith",
+      "task": "T3_statement_count",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 9,
+      "lines_removed": 1,
+      "existing_units_modified": [
+        "analyzer.py:analyze_detailed"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "analyzer.py:analyze_detailed": [
+          15,
+          15
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 354,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "function_registry",
+      "task": "T3_statement_count",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 9,
+      "lines_removed": 1,
+      "existing_units_modified": [
+        "rules.py:long_method"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "rules.py:long_method": [
+          4,
+          4
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 68,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    },
+    {
+      "design": "oo_modular",
+      "task": "T3_statement_count",
+      "existing_files_changed": 1,
+      "new_files": 0,
+      "lines_added": 9,
+      "lines_removed": 1,
+      "existing_units_modified": [
+        "detectors.py:LongMethodDetector.detect"
+      ],
+      "module_statements_modified": 0,
+      "cc_before_after_of_modified_units": {
+        "detectors.py:LongMethodDetector.detect": [
+          4,
+          4
+        ]
+      },
+      "ast_nodes_in_modified_units_before": 85,
+      "imports_added_by_file": {},
+      "dependencies_added": [],
+      "test_files_changed": []
+    }
+  ],
+  "comparisons": [
+    {
+      "task": "V0",
+      "file": "requests/__init__.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "V0",
+      "file": "requests/__version__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/_internal_utils.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/adapters.py",
+      "equal": true,
+      "n": 12
+    },
+    {
+      "task": "V0",
+      "file": "requests/api.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "V0",
+      "file": "requests/auth.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "V0",
+      "file": "requests/certs.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/compat.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/cookies.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "V0",
+      "file": "requests/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/help.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "V0",
+      "file": "requests/hooks.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/models.py",
+      "equal": true,
+      "n": 13
+    },
+    {
+      "task": "V0",
+      "file": "requests/packages.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/sessions.py",
+      "equal": true,
+      "n": 9
+    },
+    {
+      "task": "V0",
+      "file": "requests/status_codes.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/structures.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "requests/utils.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "V0",
+      "file": "click/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "click/_compat.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "V0",
+      "file": "click/_termui_impl.py",
+      "equal": true,
+      "n": 11
+    },
+    {
+      "task": "V0",
+      "file": "click/_textwrap.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "click/_winconsole.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "click/core.py",
+      "equal": true,
+      "n": 33
+    },
+    {
+      "task": "V0",
+      "file": "click/decorators.py",
+      "equal": true,
+      "n": 6
+    },
+    {
+      "task": "V0",
+      "file": "click/exceptions.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "V0",
+      "file": "click/formatting.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "V0",
+      "file": "click/globals.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "click/parser.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "V0",
+      "file": "click/shell_completion.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "V0",
+      "file": "click/termui.py",
+      "equal": true,
+      "n": 14
+    },
+    {
+      "task": "V0",
+      "file": "click/testing.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "V0",
+      "file": "click/types.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "V0",
+      "file": "click/utils.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/_identifier.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/async_utils.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/bccache.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/compiler.py",
+      "equal": true,
+      "n": 18
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/constants.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/debug.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/defaults.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/environment.py",
+      "equal": true,
+      "n": 20
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/ext.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/filters.py",
+      "equal": true,
+      "n": 23
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/idtracking.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/lexer.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/loaders.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/meta.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/nativetypes.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/nodes.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/optimizer.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/parser.py",
+      "equal": true,
+      "n": 11
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/runtime.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/sandbox.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/tests.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/utils.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "V0",
+      "file": "jinja2/visitor.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/__init__.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/__version__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/_internal_utils.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/adapters.py",
+      "equal": true,
+      "n": 12
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/api.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/auth.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/certs.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/compat.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/cookies.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/help.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/hooks.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/models.py",
+      "equal": true,
+      "n": 16
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/packages.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/sessions.py",
+      "equal": true,
+      "n": 9
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/status_codes.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/structures.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "requests/utils.py",
+      "equal": true,
+      "n": 10
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/_compat.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/_termui_impl.py",
+      "equal": true,
+      "n": 11
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/_textwrap.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/_winconsole.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/core.py",
+      "equal": true,
+      "n": 36
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/decorators.py",
+      "equal": true,
+      "n": 6
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/exceptions.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/formatting.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/globals.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/parser.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/shell_completion.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/termui.py",
+      "equal": true,
+      "n": 14
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/testing.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/types.py",
+      "equal": true,
+      "n": 7
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "click/utils.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/_identifier.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/async_utils.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/bccache.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/compiler.py",
+      "equal": true,
+      "n": 18
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/constants.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/debug.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/defaults.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/environment.py",
+      "equal": true,
+      "n": 23
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/ext.py",
+      "equal": true,
+      "n": 10
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/filters.py",
+      "equal": true,
+      "n": 23
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/idtracking.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/lexer.py",
+      "equal": true,
+      "n": 6
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/loaders.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/meta.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/nativetypes.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/nodes.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/optimizer.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/parser.py",
+      "equal": true,
+      "n": 12
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/runtime.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/sandbox.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/tests.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/utils.py",
+      "equal": true,
+      "n": 7
+    },
+    {
+      "task": "T1_deep_nesting",
+      "file": "jinja2/visitor.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/__init__.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/__version__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/_internal_utils.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/adapters.py",
+      "equal": true,
+      "n": 12
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/api.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/auth.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/certs.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/compat.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/cookies.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/help.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/hooks.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/models.py",
+      "equal": true,
+      "n": 13
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/packages.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/sessions.py",
+      "equal": true,
+      "n": 9
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/status_codes.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/structures.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "requests/utils.py",
+      "equal": true,
+      "n": 9
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/_compat.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/_termui_impl.py",
+      "equal": true,
+      "n": 13
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/_textwrap.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/_winconsole.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/core.py",
+      "equal": true,
+      "n": 33
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/decorators.py",
+      "equal": true,
+      "n": 6
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/exceptions.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/formatting.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/globals.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/parser.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/shell_completion.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/termui.py",
+      "equal": true,
+      "n": 14
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/testing.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/types.py",
+      "equal": true,
+      "n": 6
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "click/utils.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/_identifier.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/async_utils.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/bccache.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/compiler.py",
+      "equal": true,
+      "n": 18
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/constants.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/debug.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/defaults.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/environment.py",
+      "equal": true,
+      "n": 20
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/ext.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/filters.py",
+      "equal": true,
+      "n": 23
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/idtracking.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/lexer.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/loaders.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/meta.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/nativetypes.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/nodes.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/optimizer.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/parser.py",
+      "equal": true,
+      "n": 11
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/runtime.py",
+      "equal": true,
+      "n": 8
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/sandbox.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/tests.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/utils.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T2_too_many_returns",
+      "file": "jinja2/visitor.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/__version__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/_internal_utils.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/adapters.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/api.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/auth.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/certs.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/compat.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/cookies.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/help.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/hooks.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/models.py",
+      "equal": true,
+      "n": 7
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/packages.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/sessions.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/status_codes.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/structures.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "requests/utils.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/_compat.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/_termui_impl.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/_textwrap.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/_winconsole.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/core.py",
+      "equal": true,
+      "n": 19
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/decorators.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/formatting.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/globals.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/parser.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/shell_completion.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/termui.py",
+      "equal": true,
+      "n": 9
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/testing.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/types.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "click/utils.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/__init__.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/_identifier.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/async_utils.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/bccache.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/compiler.py",
+      "equal": true,
+      "n": 10
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/constants.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/debug.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/defaults.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/environment.py",
+      "equal": true,
+      "n": 10
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/exceptions.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/ext.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/filters.py",
+      "equal": true,
+      "n": 5
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/idtracking.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/lexer.py",
+      "equal": true,
+      "n": 2
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/loaders.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/meta.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/nativetypes.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/nodes.py",
+      "equal": true,
+      "n": 1
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/optimizer.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/parser.py",
+      "equal": true,
+      "n": 4
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/runtime.py",
+      "equal": true,
+      "n": 6
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/sandbox.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/tests.py",
+      "equal": true,
+      "n": 0
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/utils.py",
+      "equal": true,
+      "n": 3
+    },
+    {
+      "task": "T3_statement_count",
+      "file": "jinja2/visitor.py",
+      "equal": true,
+      "n": 0
+    }
+  ]
+}

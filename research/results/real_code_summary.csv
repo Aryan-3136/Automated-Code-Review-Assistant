@@ -1,0 +1,10 @@
+package,file,lines,ast_nodes,warnings,long_method,large_class,excessive_parameters
+requests,sessions.py,831,2541,9,6,1,2
+requests,models.py,1039,3505,13,9,2,2
+requests,adapters.py,696,1972,12,9,1,2
+click,core.py,3047,12613,33,21,6,6
+click,parser.py,531,2489,8,6,0,2
+click,decorators.py,562,2142,6,5,0,1
+jinja2,environment.py,1672,6596,20,11,2,7
+jinja2,parser.py,1049,6956,11,10,1,0
+jinja2,compiler.py,1998,11700,18,15,1,2

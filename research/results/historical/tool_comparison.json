@@ -1,0 +1,169 @@
+{
+  "tool_versions": {
+    "pylint": "pylint 4.1.5",
+    "radon": "6.0.1"
+  },
+  "pylint_command": "pylint --disable=all --enable=R0913,R0904,R0915,R1702,R0911 --max-args=5 --max-public-methods=10 --max-statements=30 --max-nested-blocks=3 --max-returns=6",
+  "corpus": {
+    "files": 51,
+    "functions": 1527,
+    "classes": 271
+  },
+  "pylint_messages_total": 143,
+  "pylint_unmapped": 0,
+  "agreement": {
+    "excessive_parameters_as_defined_vs_R0913": {
+      "units": 1527,
+      "both": 43,
+      "only_ours": 5,
+      "only_other": 0,
+      "neither": 1479,
+      "percent_agreement": 99.67,
+      "cohen_kappa": 0.943,
+      "jaccard": 0.896
+    },
+    "excessive_parameters_pylint_aligned_vs_R0913": {
+      "units": 1527,
+      "both": 43,
+      "only_ours": 0,
+      "only_other": 0,
+      "neither": 1484,
+      "percent_agreement": 100.0,
+      "cohen_kappa": 1.0,
+      "jaccard": 1.0
+    },
+    "large_class_all_methods_vs_R0904": {
+      "units": 271,
+      "both": 18,
+      "only_ours": 8,
+      "only_other": 0,
+      "neither": 245,
+      "percent_agreement": 97.05,
+      "cohen_kappa": 0.803,
+      "jaccard": 0.692
+    },
+    "large_class_public_only_vs_R0904": {
+      "units": 271,
+      "both": 18,
+      "only_ours": 0,
+      "only_other": 0,
+      "neither": 253,
+      "percent_agreement": 100.0,
+      "cohen_kappa": 1.0,
+      "jaccard": 1.0
+    },
+    "long_method_statements_vs_R0915": {
+      "units": 1527,
+      "both": 40,
+      "only_ours": 3,
+      "only_other": 2,
+      "neither": 1482,
+      "percent_agreement": 99.67,
+      "cohen_kappa": 0.939,
+      "jaccard": 0.889
+    },
+    "long_method_physical_span_vs_R0915": {
+      "units": 1527,
+      "both": 42,
+      "only_ours": 156,
+      "only_other": 0,
+      "neither": 1329,
+      "percent_agreement": 89.78,
+      "cohen_kappa": 0.319,
+      "jaccard": 0.212
+    },
+    "deep_nesting_vs_R1702": {
+      "units": 1527,
+      "both": 24,
+      "only_ours": 6,
+      "only_other": 0,
+      "neither": 1497,
+      "percent_agreement": 99.61,
+      "cohen_kappa": 0.887,
+      "jaccard": 0.8
+    },
+    "too_many_returns_vs_R0911": {
+      "units": 1527,
+      "both": 5,
+      "only_ours": 0,
+      "only_other": 0,
+      "neither": 1522,
+      "percent_agreement": 100.0,
+      "cohen_kappa": 1.0,
+      "jaccard": 1.0
+    }
+  },
+  "spearman": {
+    "span_vs_radon_sloc": {
+      "n": 1527,
+      "rho": 0.889,
+      "ci95": [
+        0.871,
+        0.904
+      ]
+    },
+    "span_vs_radon_cc": {
+      "n": 1356,
+      "rho": 0.717,
+      "ci95": [
+        0.686,
+        0.747
+      ]
+    },
+    "statements_vs_radon_sloc": {
+      "n": 1527,
+      "rho": 0.912,
+      "ci95": [
+        0.897,
+        0.925
+      ]
+    }
+  },
+  "long_method_definition_effect": {
+    "functions": 1527,
+    "flagged_physical_span_gt30": 198,
+    "of_those_radon_sloc_le30": 115,
+    "of_those_radon_sloc_missing": 0,
+    "flagged_statements_gt30": 43,
+    "flagged_radon_sloc_gt30": 83
+  },
+  "param_disagreements": {
+    "params": [
+      {
+        "f": "click/_compat.py",
+        "line": 53,
+        "name": "__init__",
+        "ours": 6,
+        "pylint_style": 5
+      },
+      {
+        "f": "click/core.py",
+        "line": 1014,
+        "name": "main",
+        "ours": 6,
+        "pylint_style": 5
+      },
+      {
+        "f": "click/decorators.py",
+        "line": 412,
+        "name": "version_option",
+        "ours": 6,
+        "pylint_style": 4
+      },
+      {
+        "f": "click/termui.py",
+        "line": 603,
+        "name": "secho",
+        "ours": 6,
+        "pylint_style": 5
+      },
+      {
+        "f": "jinja2/ext.py",
+        "line": 225,
+        "name": "npgettext",
+        "ours": 6,
+        "pylint_style": 0
+      }
+    ]
+  }
+}
