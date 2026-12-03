@@ -51,3 +51,4 @@ class CodeAnalyzer:
             raise ValueError("Only .py files can be analyzed")
         source = file.read_text(encoding="utf-8")
         return self.analyze(source, str(file))
+
