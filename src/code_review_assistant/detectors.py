@@ -71,3 +71,4 @@ class ExcessiveParametersDetector(SmellDetector):
                     "Group related parameters or simplify this function.",
                 ))
         return findings
+ 
