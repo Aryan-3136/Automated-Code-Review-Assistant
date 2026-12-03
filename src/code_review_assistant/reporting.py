@@ -16,3 +16,4 @@ class ReportGenerator:
 
     def as_json(self, result):
         return json.dumps(result.to_dict(), indent=2)
+ 
